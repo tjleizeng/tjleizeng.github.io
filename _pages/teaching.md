@@ -20,11 +20,12 @@ I have mentored seven students and junior collaborators at Purdue University: Mi
 
 ### Selected Student Achievements
 
+- **Yufan Flynn Zhang (first author):** [PhantomSplat: Stealthy Post-Reconstruction Attacks on 3D Gaussian Splatting](/publications/#zhang2027phantomsplat) was accepted to **ICLR 2027**.
 - **Ruichen Tan (first author):** [Worst-Case Hidden-Vehicle Trajectory Search in Spatiotemporal Occlusion Regions](/publications/#tan2026hiddenvehicle) received the **Best Paper Award** and was accepted as an oral presentation at the ECCV 2026 Workshop on Safe and Defensive Autonomous Driving (SDAD).
-- **Zhiyu Joey Cai (first author):** [Controllable Road Marking Generation](/publications/#cai2026roadmarking) was accepted to the **NeurIPS 2026 main track**.
+- **Zhiyu Joey Cai (first author):** [Controllable Road Marking Generation](/publications/#cai2026roadmarking) was presented as a main-track poster at **NeurIPS 2026**.
 - **Hongli Li (first author):** [Anticipatory demand planning for microtransit with strategic use of latent capacity at fixed stops](/publications/#li2026anticipatory) was published in _Transportation Research Part E: Logistics and Transportation Review_, 212 (2026), 104939.
 - **Ziyuan Yang (first author):** [RiskLens: Auditing the Causal Geometry of End-to-End Driving Policies](/publications/#yang2026risklens), 1st IJCAI Workshop on Safe Physical AI, 2026.
-- **Mithun Debnath (first author):** Ride-Hailing Expansion and Urban Traffic Safety: A Data-Driven Perspective was accepted by ASCE's _Journal of Transportation Engineering_.
+- **Mithun Debnath (first author):** [Ride-Hailing Expansion and Urban Traffic Safety: A Data-Driven Perspective](/publications/#debnath2027ridehailing) was published online on December 1, 2026, in ASCE's _Journal of Transportation Engineering, Part A: Systems_.
 
 ## Invited Talks
 

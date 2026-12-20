@@ -26,14 +26,12 @@ latest_posts:
   enabled: false
 ---
 
-I am a postdoctoral associate at Purdue University working on transportation AI, simulation, and cyber-physical systems. My research builds scalable models and decision systems for ride-hailing, shared autonomous electric fleets, evacuation, and transportation security.
+I am a postdoctoral associate at Purdue University's Transportation Cybersecurity and Resiliency Center. I use machine learning to make large-scale transportation simulations faster and more realistic. I then use those simulations to test how well control policies work under rare or disruptive conditions.
 
-I completed my Ph.D. in Transportation and Infrastructure Systems Engineering at Purdue University, where my dissertation focused on efficient and secure ride-hailing services. I also served as student lead for the U.S. Department of Energy METS-R project and helped build METS-R SIM, an open-source city-scale multimodal electric mobility simulator.
+I earned my Ph.D. in Transportation and Infrastructure Systems Engineering at Purdue, where I studied how to make ride-hailing services more efficient and secure. As student lead for the U.S. Department of Energy's METS-R project, I helped build [METS-R SIM](https://umnilab.github.io/METS-R_doc/Welcome.html), an open-source simulator for citywide electric mobility.
 
-My current research is organized around three connected directions:
+- **Transportation AI.** I develop reinforcement learning methods for [dynamic pricing](https://github.com/umnilab/RL_pricing) and study how to reposition ride-hailing vehicles as demand changes.
+- **Network-level simulation.** I connect METS-R SIM with CARLA and autonomous driving software to test driving scenarios under repeatable conditions.
+- **Transportation security.** I study how [adversarial bookings](https://github.com/umnilab/ADV_Booking) disrupt mobility services. Our work on [hidden-vehicle trajectories](/publications/#tan2026hiddenvehicle) won the Best Paper Award at the ECCV 2026 Workshop on Safe and Defensive Autonomous Driving.
 
-- **Transportation AI:** reinforcement learning for pricing, relocation, and control in mobility-on-demand systems, including my Transportation Research Part B work on [dynamic pricing in ride-hailing systems](https://github.com/umnilab/RL_pricing).
-- **Network-level simulation:** city-scale simulation for multimodal electric mobility and service operations, centered on [METS-R SIM](https://umnilab.github.io/METS-R_doc/Welcome.html).
-- **CPS operation and security:** simulation-supported analysis of cyber-physical transportation systems, including network-level risks from [adversarial booking attacks](https://github.com/umnilab/ADV_Booking).
-
-Recent work includes [Stable GFlowNets with TV Monitoring and Probabilistic Guarantees](/publications/#lei2026stablegflownets) and [Controllable Road Marking Generation](/publications/#cai2026roadmarking), both accepted to NeurIPS 2026. Our work on [worst-case hidden-vehicle trajectory search](/publications/#tan2026hiddenvehicle) received the Best Paper Award and was accepted for an oral presentation at the ECCV 2026 Workshop on Safe and Defensive Autonomous Driving (SDAD).
+Outside of research, I enjoy jogging, reading for pleasure, and playing the bamboo flute.

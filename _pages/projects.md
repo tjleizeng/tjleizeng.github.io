@@ -13,6 +13,8 @@ I build scalable models and decision systems for transportation systems where de
 
 Representative work: [Scalable reinforcement learning approaches for dynamic pricing in ride-hailing systems](/publications/#lei2023pricing), Transportation Research Part B. Project: [umnilab/RL_pricing](https://github.com/umnilab/RL_pricing).
 
+I also study how the expansion of ride-hailing services affects [urban traffic safety](/publications/#debnath2027ridehailing).
+
 ## Network-Level Simulation
 
 I develop simulation platforms and simulation-supported reasoning methods for evaluating emerging mobility systems before they are deployed in real cities.
@@ -31,10 +33,14 @@ My Ph.D. research studied how mobility-on-demand systems can operate efficiently
 
 Representative work: [Assessing the risks of adversarial booking attack to autonomous mobility-on-demand services](/publications/#lei2025adversarialbooking), Transportation Research Part C. Project: [umnilab/ADV_Booking](https://github.com/umnilab/ADV_Booking).
 
-Recent work extends this direction to generative models and autonomous-system evaluation:
+## Generative Models and Adversarial Testing
 
-- [Stable GFlowNets with TV Monitoring and Probabilistic Guarantees](/publications/#lei2026stablegflownets), accepted to NeurIPS 2026.
-- [Controllable Road Marking Generation](/publications/#cai2026roadmarking), accepted to the NeurIPS 2026 main track.
+I develop methods for finding rare scenarios that expose weaknesses in decision systems. My collaborators and I also study how changes to a simulated scene can affect autonomous systems.
+
+- [PhantomSplat: Stealthy Post-Reconstruction Attacks on 3D Gaussian Splatting](/publications/#zhang2027phantomsplat), accepted to ICLR 2027.
+- [Discovery of Adversarial Endgame Chess Positions](/publications/#rosenthal2027endgame), accepted to KDD 2027.
+- [Stable GFlowNets with TV Monitoring and Probabilistic Guarantees](/publications/#lei2026stablegflownets), NeurIPS 2026 main-track poster.
+- [Controllable Road Marking Generation](/publications/#cai2026roadmarking), NeurIPS 2026 main-track poster.
 - [Worst-Case Hidden-Vehicle Trajectory Search in Spatiotemporal Occlusion Regions](/publications/#tan2026hiddenvehicle), Best Paper Award and accepted oral presentation at the ECCV 2026 Workshop on Safe and Defensive Autonomous Driving (SDAD).
 - [RiskLens: Auditing the Causal Geometry of End-to-End Driving Policies](/publications/#yang2026risklens), 1st IJCAI Workshop on Safe Physical AI, 2026.
 
